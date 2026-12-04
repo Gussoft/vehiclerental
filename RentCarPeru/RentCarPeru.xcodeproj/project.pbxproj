@@ -1,0 +1,419 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		10C197DFB364576A501AA158 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FE2F4A5DA02337D1B3203A0 /* AppTheme.swift */; };
+		1203E66140739A2C21A17B84 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CCBF2C79787901F0CEA936F /* LoginView.swift */; };
+		4B3714D53E24D7FF9A3C62AB /* DTOs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AC0F2116BFF2AF002970AE /* DTOs.swift */; };
+		5E9B7BAD9425F520FE3D2234 /* RentCarPeruApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18A505CA8467971BC272501A /* RentCarPeruApp.swift */; };
+		60AF6B5D721171612B2BF5C7 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71AB49DB7816568D2442A530 /* APIClient.swift */; };
+		618C6876E1636C8C09FE0C68 /* RentCarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 856EC7AEC71D50C103FA3980 /* RentCarService.swift */; };
+		73A381F80265E4EE72510EE3 /* VehicleArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEABF76555B132BE376E1880 /* VehicleArtwork.swift */; };
+		80ED0B7CD86ECFA66540B5F5 /* MyRentalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FD8623A6D74E528EBDF77DE /* MyRentalsView.swift */; };
+		9281BF33F2FAE691DF4E3E85 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A31B3AE4D479BC274C978ABC /* ProfileView.swift */; };
+		D1039E649BBE14901B735151 /* AdminDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC6CAC028F9687D186C068F7 /* AdminDashboardView.swift */; };
+		DAFF300F1532298AFBA40804 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5D216A6B22217C1068A8C68 /* MainTabView.swift */; };
+		FBA7056A3C9A36E93899E9B7 /* TokenStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EBD87DAED3DE97499878632 /* TokenStore.swift */; };
+		FF21813EE9F59A36FEB3B22E /* VehicleDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAB6FE8DAE56D38D71D0E04C /* VehicleDetailView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		15AC0F2116BFF2AF002970AE /* DTOs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DTOs.swift; sourceTree = "<group>"; };
+		18A505CA8467971BC272501A /* RentCarPeruApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RentCarPeruApp.swift; sourceTree = "<group>"; };
+		339C1C22FD29CCF5E141F779 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3FE2F4A5DA02337D1B3203A0 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		71AB49DB7816568D2442A530 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		7CCBF2C79787901F0CEA936F /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		7EBD87DAED3DE97499878632 /* TokenStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TokenStore.swift; sourceTree = "<group>"; };
+		7FD8623A6D74E528EBDF77DE /* MyRentalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyRentalsView.swift; sourceTree = "<group>"; };
+		856EC7AEC71D50C103FA3980 /* RentCarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RentCarService.swift; sourceTree = "<group>"; };
+		A31B3AE4D479BC274C978ABC /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		B5D216A6B22217C1068A8C68 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		BAB6FE8DAE56D38D71D0E04C /* VehicleDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleDetailView.swift; sourceTree = "<group>"; };
+		DEABF76555B132BE376E1880 /* VehicleArtwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleArtwork.swift; sourceTree = "<group>"; };
+		EC6CAC028F9687D186C068F7 /* AdminDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminDashboardView.swift; sourceTree = "<group>"; };
+		F5BF48AA40CAD7891EB709FC /* RentCarPeru.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RentCarPeru.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1BADDC1D73C1A20F347483E1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F5BF48AA40CAD7891EB709FC /* RentCarPeru.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		21A42BFD368CBF2C38D1571D /* Vehicles */ = {
+			isa = PBXGroup;
+			children = (
+				DEABF76555B132BE376E1880 /* VehicleArtwork.swift */,
+				BAB6FE8DAE56D38D71D0E04C /* VehicleDetailView.swift */,
+			);
+			path = Vehicles;
+			sourceTree = "<group>";
+		};
+		2C3D5A120C0EACCBF1BCDC52 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				A31B3AE4D479BC274C978ABC /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		35D315DEBBF45F223B169A61 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				B4046377D85B3C3B8A744F66 /* Design */,
+				C713FD5D7EA45D079BEF0378 /* Networking */,
+				391D399A901B3B891482520A /* Security */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		391D399A901B3B891482520A /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				7EBD87DAED3DE97499878632 /* TokenStore.swift */,
+			);
+			path = Security;
+			sourceTree = "<group>";
+		};
+		449D9955D41B727CBAD87A2C /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				7CCBF2C79787901F0CEA936F /* LoginView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		50F986FC4EB6BC19D76D6B0A /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				B5D216A6B22217C1068A8C68 /* MainTabView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		563ED9CE11798278508CF2E2 /* Admin */ = {
+			isa = PBXGroup;
+			children = (
+				EC6CAC028F9687D186C068F7 /* AdminDashboardView.swift */,
+			);
+			path = Admin;
+			sourceTree = "<group>";
+		};
+		887A6F90336FF23D95C3914B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				339C1C22FD29CCF5E141F779 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8D3FC6DB5D0827F168A73277 /* RentCarPeru */ = {
+			isa = PBXGroup;
+			children = (
+				D1D0524B025E57AFFF263442 /* App */,
+				35D315DEBBF45F223B169A61 /* Core */,
+				984D844B917CCD4C29DE2A97 /* Features */,
+				A1C86A29E589D48EC70B6A32 /* Models */,
+				887A6F90336FF23D95C3914B /* Resources */,
+				1BADDC1D73C1A20F347483E1 /* Products */,
+			);
+			name = RentCarPeru;
+			sourceTree = "<group>";
+		};
+		984D844B917CCD4C29DE2A97 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				563ED9CE11798278508CF2E2 /* Admin */,
+				449D9955D41B727CBAD87A2C /* Auth */,
+				50F986FC4EB6BC19D76D6B0A /* Home */,
+				2C3D5A120C0EACCBF1BCDC52 /* Profile */,
+				F3AE766E80B96D9C49278FDE /* Rentals */,
+				21A42BFD368CBF2C38D1571D /* Vehicles */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		A1C86A29E589D48EC70B6A32 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				15AC0F2116BFF2AF002970AE /* DTOs.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B4046377D85B3C3B8A744F66 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				3FE2F4A5DA02337D1B3203A0 /* AppTheme.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		C713FD5D7EA45D079BEF0378 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				71AB49DB7816568D2442A530 /* APIClient.swift */,
+				856EC7AEC71D50C103FA3980 /* RentCarService.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		D1D0524B025E57AFFF263442 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				18A505CA8467971BC272501A /* RentCarPeruApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		F3AE766E80B96D9C49278FDE /* Rentals */ = {
+			isa = PBXGroup;
+			children = (
+				7FD8623A6D74E528EBDF77DE /* MyRentalsView.swift */,
+			);
+			path = Rentals;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* RentCarPeru */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3F4B69E1C2D7780B6DE87DC8 /* Build configuration list for PBXNativeTarget "RentCarPeru" */;
+			buildPhases = (
+				F2AB5FB218DA8B84623F4557 /* Sources */,
+				4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */,
+				55B558C7EF820E6E00E5993B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RentCarPeru;
+			productName = RentCarPeru;
+			productReference = F5BF48AA40CAD7891EB709FC /* RentCarPeru.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = B8DC26C9631EB163173A49E6 /* Build configuration list for PBXProject "RentCarPeru" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8D3FC6DB5D0827F168A73277 /* RentCarPeru */;
+			productRefGroup = 1BADDC1D73C1A20F347483E1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* RentCarPeru */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		55B558C7EF820E6E00E5993B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F2AB5FB218DA8B84623F4557 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E9B7BAD9425F520FE3D2234 /* RentCarPeruApp.swift in Sources */,
+				10C197DFB364576A501AA158 /* AppTheme.swift in Sources */,
+				60AF6B5D721171612B2BF5C7 /* APIClient.swift in Sources */,
+				618C6876E1636C8C09FE0C68 /* RentCarService.swift in Sources */,
+				FBA7056A3C9A36E93899E9B7 /* TokenStore.swift in Sources */,
+				D1039E649BBE14901B735151 /* AdminDashboardView.swift in Sources */,
+				1203E66140739A2C21A17B84 /* LoginView.swift in Sources */,
+				DAFF300F1532298AFBA40804 /* MainTabView.swift in Sources */,
+				9281BF33F2FAE691DF4E3E85 /* ProfileView.swift in Sources */,
+				80ED0B7CD86ECFA66540B5F5 /* MyRentalsView.swift in Sources */,
+				73A381F80265E4EE72510EE3 /* VehicleArtwork.swift in Sources */,
+				FF21813EE9F59A36FEB3B22E /* VehicleDetailView.swift in Sources */,
+				4B3714D53E24D7FF9A3C62AB /* DTOs.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		553194FECB7E1C4EBBAFB6CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pe.rentcar.peru.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D8579749783A718541606A67 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pe.rentcar.peru.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FA9139DD8B03E3F922556BF8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FFE2104CCFAB79205AC64460 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3F4B69E1C2D7780B6DE87DC8 /* Build configuration list for PBXNativeTarget "RentCarPeru" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8579749783A718541606A67 /* Debug */,
+				553194FECB7E1C4EBBAFB6CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B8DC26C9631EB163173A49E6 /* Build configuration list for PBXProject "RentCarPeru" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA9139DD8B03E3F922556BF8 /* Debug */,
+				FFE2104CCFAB79205AC64460 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

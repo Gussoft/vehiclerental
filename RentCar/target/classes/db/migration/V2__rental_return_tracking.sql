@@ -1,0 +1,1 @@
+ALTER TABLE rentals ADD COLUMN returned_at TIMESTAMP;
